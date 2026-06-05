@@ -1,0 +1,12 @@
+{
+  "small": {
+    "eval_loss": 0.10711433738470078,
+    "eval_wer": 12.143978470509083,
+    "eval_cer": 5.518615532719905,
+    "eval_runtime": 174.6643,
+    "eval_samples_per_second": 11.451,
+    "eval_steps_per_second": 2.863,
+    "epoch": 0.7062146892655368,
+    "training_time_minutes": 246.25338649749756
+  }
+}

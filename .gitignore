@@ -1,0 +1,43 @@
+# 数据缓存目录
+cache/
+*.cache
+
+# 模型文件
+*.bin
+*.pt
+*.pth
+*.safetensors
+pytorch_model*
+
+# 数据集
+data/wav/
+data/transcript/
+*.tar.gz
+*.zip
+
+# 输出目录
+aishell-output-*/
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# HuggingFace 缓存
+hf_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+wandb/
